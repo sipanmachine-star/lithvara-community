@@ -1,5 +1,9 @@
-# گزارش امنیتی | Security reporting
+# Security Reporting
 
-آسیب‌پذیری، اطلاعات محرمانه یا جزئیات بازتولید را در Issue یا Discussion عمومی نگذارید. اگر گزینهٔ **Report a vulnerability** در بخش **Security** فعال است، از همان مسیر خصوصی استفاده کنید. اگر فعال نیست، تا معرفی کانال خصوصی رسمی جزئیات را منتشر نکنید.
+Do not post vulnerability details, reproduction steps, or sensitive information in a public issue or discussion.
 
-Do not post sensitive details publicly. Use the repository's private vulnerability reporting option when enabled.
+If **Report a vulnerability** is available under the repository's **Security** tab, use that private channel. Otherwise, contact NEW TECH privately to arrange a secure reporting channel before sharing technical details.
+
+[Telegram: @stone_processing_plants](https://t.me/stone_processing_plants) · [jafari.mundo@gmail.com](mailto:jafari.mundo@gmail.com)
+
+Never include credentials, customer records, or production data in an initial report.

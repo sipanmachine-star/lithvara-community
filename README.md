@@ -1,25 +1,23 @@
-# لیت‌وارا | LITHVARA by NEW TECH
+# LITHVARA by NEW TECH
 
-[فارسی](#معرفی) · [English](#english) · [نقشه‌های ماشین‌آلات | Machine drawings](MACHINE-DRAWINGS.md)
+**Stone factory management, from block intake to delivery.**
 
-## معرفی
+LITHVARA is designed to help stone processors follow each block through slab production, stock movements, and dispatch. The goal is to give managers a clear view of where material is and what has happened to it, without asking operators to enter the same information twice.
 
-لیت‌وارا برای ردیابی سنگ از ورود کوپ تا تولید اسلب، انبار و تحویل طراحی شده است. این مخزن برای معرفی محصول، گفت‌وگو و همکاری است؛ کد محصول، معماری داخلی و فایل نصب در آن منتشر نمی‌شود.
+## See the workflow
 
-- **دمو و خرید:** آشنایی با گردش کار کارخانه از طریق دموی هدایت‌شده با دادهٔ نمونه.
-- **همکاری فروش و استقرار:** برای فروشندگان صنعتی، شرکت‌های خدمات کارخانه و تیم‌های استقرار.
-- **همکاری در توسعه:** پیشنهاد قابلیت، بازخورد تجربهٔ کاربری و همکاری در ترجمه. همکاری فنی به‌صورت جداگانه بررسی می‌شود.
-- **نقشه‌های ماشین‌آلات:** [بخش مستقل معرفی بسته‌ها و استعلام خرید](MACHINE-DRAWINGS.md).
+- **Block intake:** Identify incoming stone blocks and record their receipt.
+- **Production and inventory:** Follow slabs from cutting through inventory movements.
+- **Dispatch:** Trace the material sent to fulfill an order.
 
-[درخواست دمو، خرید یا همکاری در تلگرام](https://t.me/stone_processing_plants) · [jafari.mundo@gmail.com](mailto:jafari.mundo@gmail.com) · [راهنمای همکاری و ارتباط](CONTRIBUTING.md) · [گزارش خصوصی امنیتی](SECURITY.md)
+## Work with NEW TECH
 
-## English
+- **Request a demo:** Walk through the factory workflow with sample data.
+- **Sales and implementation:** Get in touch about distribution, local deployment, or support.
+- **Product feedback:** Share feature ideas, usability feedback, or translation suggestions. Technical collaboration is arranged separately.
 
-LITHVARA by NEW TECH is designed to help stone factories track blocks, slabs, inventory movements, and delivery. This is the public product and collaboration hub, not the product source repository.
+[Telegram: @stone_processing_plants](https://t.me/stone_processing_plants) · [jafari.mundo@gmail.com](mailto:jafari.mundo@gmail.com)
 
-- **Demo and sales:** Guided demonstrations with sample data.
-- **Sales and implementation partners:** For industrial suppliers and local deployment teams.
-- **Product collaboration:** Feature ideas, usability feedback, and translation.
-- **Stone-processing machine drawings:** [Separate catalog and quotation information](MACHINE-DRAWINGS.md).
+[Stone processing machinery and drawing inquiries](MACHINE-DRAWINGS.md) · [Collaboration guidelines](CONTRIBUTING.md) · [Security reporting](SECURITY.md)
 
-No source code, factory information, build artifacts, or original drawings are distributed here.
+This public repository is a product showcase, not a software download. It does not contain source code, internal architecture, factory data, installation files, or original engineering drawings.
